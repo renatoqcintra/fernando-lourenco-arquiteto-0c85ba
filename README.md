@@ -1,2 +1,11 @@
-# fernando-lourenco-arquiteto-0c85ba
-Escritório de Arquitetura em  — site oficial
+# Fernando Lourenço Arquiteto
+
+Site gerado com dados publicos do Google Maps. Layout: Comércio local.
+
+## Estrutura
+
+- `index.html` — pagina do site
+- `vercel.json` — config de URLs limpas (sem `.html`)
+- `assets/` — fotos publicas do Google Maps usadas no site
+
+Qualquer commit na branch `main` dispara um novo deploy na Vercel.
